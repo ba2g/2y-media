@@ -705,3 +705,9 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
   html.y2-home .y2home .y2-hero{--y-hero-h:calc(100vh - 60px)!important;min-height:var(--y-hero-h)!important}
   @supports (height:100svh){html.y2-home .y2home .y2-hero{--y-hero-h:calc(100svh - 60px)!important}}
 }
+
+/* telefon: yürüyüş bandı kare; video yüksekliğe oturur, boş kalan sağ-sol kenarlar kırpılır (baş ve ayak kesilmez) */
+@media (max-width:800px){
+  .y2home .y2-mix .y2-band{aspect-ratio:1/1!important;margin-left:calc(var(--y-mix-gap,16px) * -1)!important;margin-right:calc(var(--y-mix-gap,16px) * -1)!important;width:auto!important}
+  .y2home .y2-mix .y2-band video{object-fit:cover!important;object-position:center center!important}
+}
