@@ -14,8 +14,8 @@
   // ---- ARA BANT: yürüyüş videosu, "Öne Çıkanlar" sıralarının arasında tam genişlikte ----
   // afterRow: kaçıncı sıradan sonra gelsin (0 = gösterme) · href: tıklanınca gidilecek sayfa (boşsa Tüm Ürünler)
   var WALK = {
-    src: 'https://cdn.jsdelivr.net/gh/ba2g/2y-media@4ed70bd250400e8ed63d4df00371572066e5092c/banner/yuruyus-hd.mp4',
-    poster: 'https://cdn.jsdelivr.net/gh/ba2g/2y-media@4ed70bd250400e8ed63d4df00371572066e5092c/banner/yuruyus-hd.jpg',
+    src: 'https://cdn.jsdelivr.net/gh/ba2g/2y-media@14e433a0c5ad84feb930329c3b5ceed35456f882/banner/yuruyus2.mp4',
+    poster: 'https://cdn.jsdelivr.net/gh/ba2g/2y-media@14e433a0c5ad84feb930329c3b5ceed35456f882/banner/yuruyus2.jpg',
     afterRow: 5,
     href: ''
   };
