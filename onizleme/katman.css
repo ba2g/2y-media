@@ -715,3 +715,14 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
 /* yürüyüş bandının altındaki ürün sırası banda yapışmasın */
 .y2home .y2-mix .y2-band{margin-bottom:32px!important}
 @media (max-width:800px){.y2home .y2-mix .y2-band{margin-top:20px!important;margin-bottom:20px!important}}
+
+/* ---------- Sepete Ekle: telefonda da siyah zemin + beyaz yazı (iOS'un kendi düğme görünümü ve dokunma sonrası "hover" kapalı) ---------- */
+#divSatinAl .basketBtn input.Addtobasket,#divSatinAl .basketBtn input.btnAddBasketOnDetail,
+input.Addtobasket.btnAddBasketOnDetail{-webkit-appearance:none!important;appearance:none!important;background:#0A0A0A!important;background-image:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;border:1px solid #0A0A0A!important;border-radius:0!important;text-shadow:none!important}
+@media (hover:none){
+  #divSatinAl .basketBtn input.Addtobasket:hover,#divSatinAl .basketBtn input.btnAddBasketOnDetail:hover,
+  #divSatinAl .basketBtn input.Addtobasket:active,#divSatinAl .basketBtn input.Addtobasket:focus{background:#0A0A0A!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+}
+@media (hover:hover){
+  #divSatinAl .basketBtn input.Addtobasket:hover,#divSatinAl .basketBtn input.btnAddBasketOnDetail:hover{background:#fff!important;color:#0A0A0A!important;-webkit-text-fill-color:#0A0A0A!important}
+}
