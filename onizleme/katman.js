@@ -370,6 +370,13 @@
       d.documentElement.classList.add('y2-rail-on');
     }
     if (d.getElementById('ProductDetailMain')) setTimeout(buildRail, 300);
+    // üst bar hep görünür: sayfa kaydırılınca küçülür (html'e y2-scrolled sınıfı eklenir)
+    (function () {
+      var root = d.documentElement, tick = false;
+      function upd() { tick = false; root.classList.toggle('y2-scrolled', (window.pageYOffset || root.scrollTop || 0) > 24); }
+      window.addEventListener('scroll', function () { if (!tick) { tick = true; (window.requestAnimationFrame || setTimeout)(upd); } }, { passive: true });
+      upd();
+    })();
     function guideSoon() { clearTimeout(guideT); guideT = setTimeout(function () { try { ensureGuide(); } catch (e) {} }, 200); }
     if (d.getElementById('ProductDetailMain') || d.querySelector('.ProductDetail')) { setTimeout(guideSoon, 900); setTimeout(guideSoon, 2500); }
     scan(d);

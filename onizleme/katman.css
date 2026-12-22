@@ -646,3 +646,39 @@ html.y2-hero-light .y2home .y2-hero .y2-hero-side .y2-btn,html.y2-hero-light .y2
   .y2home .y2-mix-row{grid-template-columns:repeat(3,minmax(0,1fr))!important}
   .y2home .y2-mix .y2-v{grid-column:auto!important;order:0!important}
 }
+
+/* ---------- üst bar hep görünür (yapışkan); başta logo büyük, kaydırınca bar ve logo küçülür ---------- */
+html body #headerNew{position:-webkit-sticky!important;position:sticky!important;top:0!important;left:auto;right:auto;width:100%!important;z-index:1001!important;background:#fff!important;transform:none!important;transition:background-color .25s ease}
+html.y2-scrolled body #headerNew{border-bottom:1px solid var(--y-line,#DADAD8)!important}
+#masthead #hb-logo svg,#masthead #hb-logo img{max-height:28px!important;transition:max-height .25s ease,filter .25s ease}
+html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{max-height:18px!important}
+#masthead .header-inner,#masthead #hb-logo{transition:height .25s ease,grid-template-rows .25s ease}
+@media (max-width:1024px){
+  #masthead,.header-main,#masthead .header-inner{transition:height .25s ease,min-height .25s ease}
+  html.y2-scrolled #masthead,html.y2-scrolled .header-main{height:52px!important;min-height:52px!important}
+  html.y2-scrolled #masthead .header-inner{height:52px!important}
+  html.y2-scrolled #masthead #hb-logo{height:52px!important}
+}
+@media (min-width:1025px){
+  #masthead .header-inner{grid-template-rows:76px auto!important}
+  #masthead #hb-logo{height:76px!important}
+  html.y2-scrolled #masthead .header-inner{grid-template-rows:52px auto!important}
+  html.y2-scrolled #masthead #hb-logo{height:52px!important}
+  html.y2-scrolled body #headerNew #masthead ul.newHeaderNavUl > li.nav-item > a{padding-top:8px!important;padding-bottom:8px!important}
+  /* ana sayfa: bar videonun üstünde saydam başlar, kaydırınca beyaz zemine ve koyu yazıya döner */
+  html.y2-home body #headerNew{position:fixed!important;top:0!important;left:0!important;right:0!important;background:transparent!important}
+  html.y2-home.y2-scrolled body #headerNew{background:#fff!important}
+  html.y2-home.y2-scrolled #masthead #hb-logo svg,html.y2-home.y2-scrolled #masthead #hb-logo img{filter:none!important}
+  html.y2-home.y2-scrolled body #headerNew .newHeaderNavigation .newHeaderNavUl > li > a,
+  html.y2-home.y2-scrolled body #headerNew .newHeaderNavigation .newHeaderNavUl > li:hover > a,
+  html.y2-home.y2-scrolled #masthead .newHeaderNavUl > li > a span,
+  html.y2-home.y2-scrolled #masthead .flex-right a,html.y2-home.y2-scrolled #masthead .flex-right span{color:#0A0A0A!important}
+  html.y2-home.y2-scrolled #masthead ul.newHeaderNavUl > li.nav-item:first-child > a span{color:var(--y-accent,#1F3FB0)!important}
+  html.y2-home.y2-scrolled #masthead input.ticimaxSearchInput{color:#0A0A0A!important;border-bottom-color:#0A0A0A!important}
+  html.y2-home.y2-scrolled #masthead input.ticimaxSearchInput::placeholder{color:#0A0A0A!important}
+  html.y2-home.y2-scrolled body #divTopProductSearch .searchform-wrapper{border-bottom-color:#0A0A0A!important}
+}
+@media (min-width:1440px){
+  #masthead .header-inner{grid-template-rows:76px!important}
+  html.y2-scrolled #masthead .header-inner{grid-template-rows:52px!important}
+}
