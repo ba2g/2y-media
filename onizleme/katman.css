@@ -714,4 +714,4 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
 
 /* yürüyüş bandının altındaki ürün sırası banda yapışmasın */
 .y2home .y2-mix .y2-band{margin-bottom:32px!important}
-@media (max-width:800px){.y2home .y2-mix .y2-band{margin-bottom:20px!important}}
+@media (max-width:800px){.y2home .y2-mix .y2-band{margin-top:20px!important;margin-bottom:20px!important}}
