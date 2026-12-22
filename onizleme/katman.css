@@ -711,3 +711,7 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
   .y2home .y2-mix .y2-band{aspect-ratio:1/1!important;margin-left:calc(var(--y-mix-gap,16px) * -1)!important;margin-right:calc(var(--y-mix-gap,16px) * -1)!important;width:auto!important}
   .y2home .y2-mix .y2-band video{object-fit:cover!important;object-position:center center!important}
 }
+
+/* yürüyüş bandının altındaki ürün sırası banda yapışmasın */
+.y2home .y2-mix .y2-band{margin-bottom:32px!important}
+@media (max-width:800px){.y2home .y2-mix .y2-band{margin-bottom:20px!important}}
