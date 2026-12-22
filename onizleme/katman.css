@@ -726,3 +726,10 @@ input.Addtobasket.btnAddBasketOnDetail{-webkit-appearance:none!important;appeara
 @media (hover:hover){
   #divSatinAl .basketBtn input.Addtobasket:hover,#divSatinAl .basketBtn input.btnAddBasketOnDetail:hover{background:#fff!important;color:#0A0A0A!important;-webkit-text-fill-color:#0A0A0A!important}
 }
+
+/* ---- Sonuçsuz arama / boş kategori ---- */
+#ProductPageProductList #divUrunYok,.ProductList #divUrunYok{grid-column:1 / -1!important;width:100%!important;float:none!important;text-align:center!important;padding:clamp(48px,10vh,120px) 16px!important}
+#divUrunYok .y2-none{display:flex;flex-direction:column;align-items:center;gap:14px}
+#divUrunYok .y2-none strong{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(22px,3vw,34px);letter-spacing:.04em;color:var(--y-ink,#0a0a0a)}
+#divUrunYok .y2-none p{margin:0;font-size:13px;color:var(--y-muted,#777);max-width:420px}
+#divUrunYok .y2-none a{font-family:'Chivo Mono',ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.08em;color:var(--y-ink,#0a0a0a)!important;text-decoration:underline;text-underline-offset:5px;padding:10px 0}
