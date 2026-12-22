@@ -682,3 +682,26 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
   #masthead .header-inner{grid-template-rows:76px!important}
   html.y2-scrolled #masthead .header-inner{grid-template-rows:52px!important}
 }
+
+/* ---------- telefon/tablet, ana sayfa: üst bar banner'ın üstünde saydam başlar (ikonlar ve logo beyaz), kaydırınca beyaz zemine döner ---------- */
+@media (max-width:1024px){
+  html.y2-home body #headerNew{position:fixed!important;top:0!important;left:0!important;right:0!important;background:transparent!important}
+  html.y2-home:not(.y2-scrolled) body #headerNew,
+  html.y2-home:not(.y2-scrolled) #headerNew .header,
+  html.y2-home:not(.y2-scrolled) #headerNew .header-wrapper,
+  html.y2-home:not(.y2-scrolled) #headerNew #masthead,
+  html.y2-home:not(.y2-scrolled) #headerNew .header-main,
+  html.y2-home:not(.y2-scrolled) #headerNew .header-inner{background:transparent!important;background-color:transparent!important;border-color:transparent!important}
+  html.y2-home:not(.y2-scrolled) #masthead #hb-logo svg,html.y2-home:not(.y2-scrolled) #masthead #hb-logo img{filter:invert(1)!important}
+  html.y2-home:not(.y2-scrolled) #masthead .header-inner > div > .nav i,
+  html.y2-home:not(.y2-scrolled) #masthead .mobile-item-button i,
+  html.y2-home:not(.y2-scrolled) #masthead .mobile-item-button a,
+  html.y2-home:not(.y2-scrolled) #masthead .mobile-item-button span{color:#fff!important}
+  html.y2-home:not(.y2-scrolled) #masthead .mobile-item-button svg,html.y2-home:not(.y2-scrolled) #masthead .mobile-item-button svg *{stroke:#fff!important}
+  html.y2-home:not(.y2-scrolled) #masthead .newMenuBtnClick span,html.y2-home:not(.y2-scrolled) #masthead .newMenuBtnClick:before,html.y2-home:not(.y2-scrolled) #masthead .newMenuBtnClick:after{background-color:#fff!important;border-color:#fff!important}
+  html.y2-home:not(.y2-scrolled) #masthead .flex-right .cart-item .sepetUrunSayisi{background:#fff!important;color:#0A0A0A!important}
+  html.y2-home.y2-scrolled body #headerNew{background:#fff!important}
+  /* banner artık sayfanın en üstünden başlar */
+  html.y2-home .y2home .y2-hero{--y-hero-h:calc(100vh - 60px)!important;min-height:var(--y-hero-h)!important}
+  @supports (height:100svh){html.y2-home .y2home .y2-hero{--y-hero-h:calc(100svh - 60px)!important}}
+}
