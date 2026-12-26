@@ -388,7 +388,7 @@ html.y2-home #headerNew{position:relative!important}
   html.y2-home body #headerNew .newHeaderNavigation .newHeaderNavUl > li > a,
   html.y2-home body #headerNew .newHeaderNavigation .newHeaderNavUl > li:hover > a,
   html.y2-home #masthead .newHeaderNavUl > li > a span,
-  html.y2-home #masthead ul.newHeaderNavUl > li.nav-item:first-child > a span,
+  html.y2-home #masthead ul.newHeaderNavUl > li.nav-item > a[href*="yeni-sezon" i] span,
   html.y2-home #masthead .flex-right a,html.y2-home #masthead .flex-right span{color:#fff!important}
   html.y2-home #masthead input.ticimaxSearchInput{color:#fff!important;border-bottom-color:#fff!important}
   html.y2-home #masthead input.ticimaxSearchInput::placeholder{color:#fff!important}
@@ -608,7 +608,7 @@ html.y2-hero-light .y2home .y2-hero .y2-hero-side .y2-btn,html.y2-hero-light .y2
   html.y2-home.y2-hero-light body #headerNew .newHeaderNavigation .newHeaderNavUl > li:hover > a,
   html.y2-home.y2-hero-light #masthead .newHeaderNavUl > li > a span,
   html.y2-home.y2-hero-light #masthead .flex-right a,html.y2-home.y2-hero-light #masthead .flex-right span{color:#0A0A0A!important}
-  html.y2-home.y2-hero-light #masthead ul.newHeaderNavUl > li.nav-item:first-child > a span{color:#0A0A0A!important}
+  html.y2-home.y2-hero-light #masthead ul.newHeaderNavUl > li.nav-item > a[href*="yeni-sezon" i] span{color:#0A0A0A!important}
   html.y2-home.y2-hero-light #masthead input.ticimaxSearchInput{color:#0A0A0A!important;border-bottom-color:#0A0A0A!important}
   html.y2-home.y2-hero-light #masthead input.ticimaxSearchInput::placeholder{color:#0A0A0A!important}
   html.y2-home.y2-hero-light body #divTopProductSearch .searchform-wrapper{border-bottom-color:#0A0A0A!important}
