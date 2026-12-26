@@ -226,7 +226,7 @@ body{font-size:13px;line-height:1.45}
 /* üstteki duyuru şeridi tasarımda yok. Geri açmak için bu satırı silin. */
 #top-bar{display:none!important}
 /* menü: ilk başlık (26FW) vurgu renginde */
-#masthead ul.newHeaderNavUl > li.nav-item:first-child > a span{color:var(--y-accent)!important}
+#masthead ul.newHeaderNavUl > li.nav-item > a[href*="yeni-sezon" i] span{color:var(--y-accent)!important}
 @media (min-width:1100px){.menubtn,.menuClose{display:none!important}}
 /* geniş ekran: menü solda, logo ortada, hesap/sepet sağda, tek satır */
 @media (min-width:1440px){
@@ -673,7 +673,7 @@ html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{
   html.y2-home.y2-scrolled body #headerNew .newHeaderNavigation .newHeaderNavUl > li:hover > a,
   html.y2-home.y2-scrolled #masthead .newHeaderNavUl > li > a span,
   html.y2-home.y2-scrolled #masthead .flex-right a,html.y2-home.y2-scrolled #masthead .flex-right span{color:#0A0A0A!important}
-  html.y2-home.y2-scrolled #masthead ul.newHeaderNavUl > li.nav-item:first-child > a span{color:var(--y-accent,#1F3FB0)!important}
+  html.y2-home.y2-scrolled #masthead ul.newHeaderNavUl > li.nav-item > a[href*="yeni-sezon" i] span{color:var(--y-accent,#1F3FB0)!important}
   html.y2-home.y2-scrolled #masthead input.ticimaxSearchInput{color:#0A0A0A!important;border-bottom-color:#0A0A0A!important}
   html.y2-home.y2-scrolled #masthead input.ticimaxSearchInput::placeholder{color:#0A0A0A!important}
   html.y2-home.y2-scrolled body #divTopProductSearch .searchform-wrapper{border-bottom-color:#0A0A0A!important}
@@ -777,4 +777,18 @@ html.y2-fit-on{overflow:hidden}
   .y2-fit{align-items:flex-end}
   .y2-fit-box{width:100vw;max-height:92dvh;padding:28px 18px calc(20px + env(safe-area-inset-bottom))}
   .y2-fit-big{font-size:80px}
+}
+
+/* ---- Menü ve üst bölüm düzeltmeleri (26 Aralık) ---- */
+/* vurgulu renk yalnızca yeni sezon bağlantısında; diğer ana menü yazıları siyah */
+#masthead ul.newHeaderNavUl > li.nav-item > a:not([href*="yeni-sezon" i]) > span{color:var(--y-ink,#0A0A0A)}
+/* boş menü etiketleri yer kaplamasın (yazıların içeri kaymasını önler) */
+.newHeaderNavUl li > a .upTagText,.newHeaderNavUl li > a .downTagText{display:none!important}
+/* favori kalbi: arkasındaki yarı saydam kutu yok */
+html body .productItem .productName .favori a.favoriteslist{background:transparent!important}
+/* telefon: logo ile dil bayrağı birbirine değmesin */
+@media (max-width:480px){
+  #masthead #hb-logo svg,#masthead #hb-logo img{max-height:22px!important}
+  html.y2-scrolled #masthead #hb-logo svg,html.y2-scrolled #masthead #hb-logo img{max-height:18px!important}
+  #masthead .header-dil-content{margin:0 2px 0 0!important}
 }
